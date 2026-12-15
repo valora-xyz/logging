@@ -396,13 +396,13 @@
   dependencies:
     google-gax "^6.0.0"
 
-"@google-cloud/logging-bunyan@^6.3.0":
-  version "6.3.0"
-  resolved "https://registry.yarnpkg.com/@google-cloud/logging-bunyan/-/logging-bunyan-6.3.0.tgz#51d9043a82b060b11dbfb362f2f02b21a12b274d"
-  integrity sha512-VAA3z/5XTaiGpwB6zGkPbP2VjZexUxj2D2pcwg81o1wb+bTzL4YZfnjigsQHc63Nx9ARNHAy9s3KITMozMALhQ==
+"@google-cloud/logging-bunyan@^6.4.0":
+  version "6.4.0"
+  resolved "https://registry.yarnpkg.com/@google-cloud/logging-bunyan/-/logging-bunyan-6.4.0.tgz#5c95193823b93ed2b059ae6f28006a21dd165071"
+  integrity sha512-nJLnfWm2ZJhOwPeUwedn2tq0SkxRi5drBELWRc68GFEbB6xGcrJYqh+Qmptf1ON887Be35DqdRsGc+LsGbaVeg==
   dependencies:
     "@google-cloud/logging" "^12.0.0"
-    google-auth-library "^11.0.0"
+    google-auth-library "^11.3.1"
 
 "@google-cloud/logging@^12.0.0", "@google-cloud/logging@^12.3.1":
   version "12.3.1"
